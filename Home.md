@@ -22,11 +22,31 @@ As máquinas do Ticket Machine estarão localizadas nas estações de trem. O cl
 
 ### Diagrama de Casos de Uso
 
-
-
 ***
 
 ### Especificações de Casos de Uso
+
+**CSU01 - Inserir Dinheiro**
+
+Atores: Cliente
+
+Sumário: Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.
+
+Complexidade: Médio
+Regras de Negócio: N/D 
+Pré-condições: N/D 
+Pós-condição: O valor inserido é adicionado ao saldo total disponível. 
+Pontos de Inclusão: N/D 
+Pontos de Extensão: N/D
+
+Fluxo Principal (Ações do Ator / Ações do Sistema)
+
+1. O Cliente insere uma nota de papel-moeda.
+2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
+3. O Sistema valida a nota de papel-moeda inserida.
+4. O Sistema adiciona o valor ao saldo disponível.
+5. O Sistema informa que a nota de papel-moeda foi aceita.
+6. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
 ***
 
