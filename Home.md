@@ -22,7 +22,7 @@ As máquinas do Ticket Machine estarão localizadas nas estações de trem. O cl
 
 ### Diagrama de Casos de Uso
 
-![Diagrama Casos de Uso](Source-Code-Inspection/Diagrama Casos de Uso.PNG)
+![Diagrama de Casos de Uso](https://github.com/leofsl/Source-Code-Inspection/blob/master/Diagrama%20Casos%20de%20Uso.PNG)
 
 ***
 
@@ -113,8 +113,23 @@ Fluxo Principal (Ações do Ator / Ações do Sistema)
 
 ### Diagramas de Classe
 
+### - Principal
+![Diagrama Classes - Principal](https://github.com/leofsl/Source-Code-Inspection/blob/master/Diagrama%20Classes%20Principal.PNG)
+
+### - Interação
+![Diagrama de Classe - Interação](https://github.com/leofsl/Source-Code-Inspection/blob/master/Diagrama%20Classes%20Intera%C3%A7%C3%A3o.PNG)
+
 ***
 
 ### Diagramas de Sequencia
+
+### - Inserir Dinheiro
+![Diagrama de Sequência - Inserir Dinheiro](https://github.com/leofsl/Source-Code-Inspection/blob/master/Diagrama%20Sequencia%20-%20Inserir%20Dinheiro.PNG)
+
+### - Solicitar Bilhete
+![Diagrama de Sequencia - Solicitar Bilhete](https://github.com/leofsl/Source-Code-Inspection/blob/master/Diagrama%20Sequencia%20-%20Solicitar%20Bilhete.PNG)
+
+### - Solicitar Troco
+![Diagrama de Sequencia - Solicitar Troco](https://github.com/leofsl/Source-Code-Inspection/blob/master/Diagrama%20Sequencia%20-%20Solicitar%20Troco.PNG)
 
 ***
