@@ -22,6 +22,8 @@ As máquinas do Ticket Machine estarão localizadas nas estações de trem. O cl
 
 ### Diagrama de Casos de Uso
 
+![Diagrama Casos de Uso](Source-Code-Inspection/Diagrama Casos de Uso.PNG)
+
 ***
 
 ### Especificações de Casos de Uso
