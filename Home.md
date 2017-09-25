@@ -109,6 +109,8 @@ Fluxo Principal (Ações do Ator / Ações do Sistema)
 
 ### Protótipo
 
+![Protótipo](https://github.com/leofsl/Source-Code-Inspection/blob/master/Prototipo.PNG)
+
 ***
 
 ### Diagramas de Classe
